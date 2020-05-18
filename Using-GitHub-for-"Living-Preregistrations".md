@@ -62,9 +62,13 @@ Sometimes assumptions are violated, or there are other unexpected outcomes of pr
 
 # 'Living preregistration' - tracking changes to the Preregistration Draft with GitHub
 
-We will leverage [GitHub's tagging and release feature](https://help.github.com/en/github/administering-a-repository/releasing-projects-on-github) in conjunction with [Semantic Versioning]((https://semver.org/)) to document and track changes to the preregistration document.
+We will leverage [GitHub's tagging and release feature](https://help.github.com/en/github/administering-a-repository/releasing-projects-on-github) in conjunction with [Semantic Versioning]((https://semver.org/)) to document and track changes to the preregistration document. I have an example workflow to demonstrate what this might look like:
 
-I (Elise) will put myself in charge of tagging, releasing and versioning the Preregistration on GitHub, so the instructions here are a) mostly here for myself, and b) for my manuscript.
+![Screen Shot 2020-05-18 at 9 27 47 pm](https://user-images.githubusercontent.com/8400682/82208252-8b318a80-994e-11ea-93b8-c6b7c762c268.png)
+
+Click on [this link](https://app.lucidchart.com/invitations/accept/ef93ef64-288f-42b1-9094-289897bea016) to visit a clearer version of the diagram above.
+
+I (Elise) be responsible for tagging, releasing and versioning the Preregistration on GitHub, so the instructions here are a) mostly here for myself, and b) for my manuscript.
 
 Note that anything up until the complete preregistration should be additionally tagged as a 'pre-release'.
 
@@ -77,4 +81,3 @@ Initial Preregistration complete. Note that 'complete' needs to be decided. Is c
 Major change to a complete Preregistration -- no looking or analysing at data | Tag and Release | `Major` increment `>1.0.0` |
 Linking implemented work to the Preregistration Item | Update Preregistration with GH Issue Link and all relevant commit hashes pertaining to that Preregistration Item + Commit. Tag and Release that preregistration commit. | `Minor` increment. |
 Adapting the Preregistration on the basis of results from preliminary or investigatory analyses |  Update Preregistration with GH Issue Link and all relevant commit hashes pertaining to that Preregistration Item + Commit. Respond to dependent incomplete Preregistration Items or Update existing / already completed Preregistration Items + Commit. Tag and Release | `Major` increment. 
-
